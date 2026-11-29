@@ -37,7 +37,7 @@ export default function ArtworkCard({
       {current ? (
         current.type === "image" ? (
           <Image
-            src={`/Dar_AlFann_by_Nawal/images/artwork/${current.src}`}
+            src={`/Dar_AlFann_by_Nawal/images/artworks/${current.src}`}
             alt={`${artwork.title}${hasMultiple ? ` — photo ${index + 1}` : ""}`}
             fill
             sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
@@ -45,7 +45,7 @@ export default function ArtworkCard({
           />
         ) : (
           <video
-            src={`/Dar_AlFann_by_Nawal/images/artwork/${current.src}`}
+            src={`/Dar_AlFann_by_Nawal/images/artworks/${current.src}`}
             controls
             playsInline
             onClick={(e) => e.stopPropagation()}
@@ -107,7 +107,7 @@ export default function ArtworkCard({
   if (variant === "flat") {
     return (
       <Link
-        href={`/gallery#${artwork.slug}`}
+        href={`/gallery#${artworks.slug}`}
         className="group relative block"
       >
         {media}
@@ -116,13 +116,13 @@ export default function ArtworkCard({
   }
 
   return (
-    <Link href={`/gallery#${artwork.slug}`} className="group block">
+    <Link href={`/gallery#${artworks.slug}`} className="group block">
       <div className="frame-corners border border-border bg-surface p-3 transition-colors group-hover:border-accent">
         {media}
       </div>
       <div className="mt-3">
-        <h3 className="font-serif text-lg">{artwork.title}</h3>
-        <p className="text-sm text-muted">{artwork.medium}</p>
+        <h3 className="font-serif text-lg">{artworks.title}</h3>
+        <p className="text-sm text-muted">{artworks.medium}</p>
       </div>
     </Link>
   );
