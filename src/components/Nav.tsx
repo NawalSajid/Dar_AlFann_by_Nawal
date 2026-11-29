@@ -22,7 +22,7 @@ export default function Nav() {
         <Link href="/" className="flex items-center gap-3">
           <span className="relative flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-full bg-background/10">
             <Image
-              src="/images/brand/logo.jpeg"
+              src="/Dar_AlFann_by_Nawal/images/brand/logo.jpeg"
               alt="Dar Al-Fann by Nawal logo"
               fill
               sizes="40px"

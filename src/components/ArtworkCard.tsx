@@ -37,7 +37,7 @@ export default function ArtworkCard({
       {current ? (
         current.type === "image" ? (
           <Image
-            src={`/images/artworks/${current.src}`}
+            src={`/Dar_AlFann_by_Nawal/images/artwork/${current.src}`}
             alt={`${artwork.title}${hasMultiple ? ` — photo ${index + 1}` : ""}`}
             fill
             sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
@@ -45,7 +45,7 @@ export default function ArtworkCard({
           />
         ) : (
           <video
-            src={`/images/artworks/${current.src}`}
+            src={`/Dar_AlFann_by_Nawal/images/artwork/${current.src}`}
             controls
             playsInline
             onClick={(e) => e.stopPropagation()}
