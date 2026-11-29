@@ -107,7 +107,7 @@ export default function ArtworkCard({
   if (variant === "flat") {
     return (
       <Link
-        href={`/gallery#${artworks.slug}`}
+        href={`/gallery#${artwork.slug}`}
         className="group relative block"
       >
         {media}
@@ -116,13 +116,13 @@ export default function ArtworkCard({
   }
 
   return (
-    <Link href={`/gallery#${artworks.slug}`} className="group block">
+    <Link href={`/gallery#${artwork.slug}`} className="group block">
       <div className="frame-corners border border-border bg-surface p-3 transition-colors group-hover:border-accent">
         {media}
       </div>
       <div className="mt-3">
-        <h3 className="font-serif text-lg">{artworks.title}</h3>
-        <p className="text-sm text-muted">{artworks.medium}</p>
+        <h3 className="font-serif text-lg">{artwork.title}</h3>
+        <p className="text-sm text-muted">{artwork.medium}</p>
       </div>
     </Link>
   );
