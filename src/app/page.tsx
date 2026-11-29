@@ -41,7 +41,7 @@ export default function Home() {
       {/* Hero */}
       <section className="relative flex min-h-[640px] items-center overflow-hidden bg-ink sm:min-h-[720px] lg:min-h-[800px]">
         <Image
-          src="/images/stock/warm-wall.jpg"
+          src="/Dar_AlFann_by_Nawal/images/stock/warm-wall.jpg"   
           alt=""
           fill
           sizes="100vw"
@@ -127,7 +127,7 @@ export default function Home() {
           <div className="relative z-10 mx-auto w-full max-w-sm rotate-1 lg:max-w-none">
             <div className="relative aspect-[4/3] overflow-hidden shadow-2xl">
               <Image
-                src="/images/artworks/process-writing.jpg"
+                src="/Dar_AlFann_by_Nawal/images/artworks/process-writing.jpg"
                 alt="Nawal hand-lettering a piece of calligraphy"
                 fill
                 sizes="(min-width: 1024px) 40vw, 80vw"
@@ -170,7 +170,7 @@ export default function Home() {
               <div className="absolute inset-0 bg-gradient-to-br from-accent/5 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
               <div className="relative aspect-square overflow-hidden rounded-xl bg-ink/5">
                 <Image
-                  src="/images/artworks/crescent-moon-2.jpeg"
+                  src="/Dar_AlFann_by_Nawal/images/artworks/crescent-moon-2.jpeg"
                   alt="Calligraphy"
                   fill
                   sizes="(min-width: 1024px) 33vw, 100vw"
@@ -198,7 +198,7 @@ export default function Home() {
               <div className="absolute inset-0 bg-gradient-to-br from-accent/5 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
               <div className="relative aspect-square overflow-hidden rounded-xl bg-ink/5">
                 <Image
-                  src="/images/artworks/paintings.jpeg"
+                  src="/Dar_AlFann_by_Nawal/images/artworks/paintings.jpeg"
                   alt="Paintings"
                   fill
                   sizes="(min-width: 1024px) 33vw, 100vw"
@@ -226,7 +226,7 @@ export default function Home() {
               <div className="absolute inset-0 bg-gradient-to-br from-accent/5 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
               <div className="relative aspect-square overflow-hidden rounded-xl bg-ink/5">
                 <Image
-                  src="/images/artworks/sketch-portrait.jpeg"
+                  src="/Dar_AlFann_by_Nawal/images/artworks/sketch-portrait.jpeg"
                   alt="Sketches"
                   fill
                   sizes="(min-width: 1024px) 33vw, 100vw"

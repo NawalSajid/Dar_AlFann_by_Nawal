@@ -63,7 +63,7 @@ export default function ServicesPage() {
             <div className="relative aspect-square overflow-hidden rounded-xl bg-ink/5">
               {service.image ? (
                 <Image
-                  src={`/images/artworks/${service.image}`}
+                  src={`/Dar_AlFann_by_Nawal/images/artworks/${service.image}`}
                   alt={service.title}
                   fill
                   sizes="(min-width: 1024px) 33vw, 100vw"

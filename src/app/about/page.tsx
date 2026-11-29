@@ -82,7 +82,7 @@ export default function AboutPage() {
               <div className="gold-frame-inner w-full">
                 <div className="relative h-full min-h-[420px] w-full overflow-hidden bg-background">
                   <Image
-                    src="/images/artworks/nawal-portrait.jpeg"
+                    src="/Dar_AlFann_by_Nawal/images/artworks/nawal-portrait.jpeg"
                     alt="Nawal"
                     fill
                     sizes="(min-width: 1024px) 40vw, 80vw"
