@@ -1,26 +1,148 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f3ebdd; /* main background — warm ivory/beige */
+  --surface: #e5d5b8; /* secondary background — soft beige */
+  --sand: #e5d5b8; /* alias of surface — no separate sand color in the approved palette */
+  --foreground: #342319; /* main text — dark espresso */
+  --muted: #342319; /* secondary text — same approved dark espresso, softened via opacity at usage */
+  --accent: #b58a3a; /* gold accent — muted antique gold */
+  --accent-deep: #d4b875; /* light gold — champagne */
+  --ink: #2b1b12; /* header / footer — deep brown */
+  --teal: #2b1b12; /* alias of ink — no separate teal in the approved palette */
+  --border: #e5d5b8;
 }
 
 @theme inline {
   --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-sand: var(--sand);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-deep: var(--accent-deep);
+  --color-ink: var(--ink);
+  --color-teal: var(--teal);
+  --color-border: var(--border);
+  --font-serif: var(--font-playfair);
+  --font-sans: var(--font-inter);
+  --font-arabic: var(--font-amiri);
+  --font-script: var(--font-script);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+h1, h2, h3, h4,
+.font-serif {
+  font-family: var(--font-serif), Georgia, serif;
+}
+
+.font-arabic {
+  font-family: var(--font-arabic), serif;
+}
+
+.font-script {
+  font-family: var(--font-script), cursive;
+}
+
+/* Gold picture-frame effect for showcase artwork. */
+.gold-frame {
+  padding: 12px;
+  background: linear-gradient(135deg, #d9be86, #9a793f 45%, #d9be86 70%, #9a793f);
+  box-shadow: 0 24px 60px -24px rgba(36, 26, 15, 0.4);
+}
+
+.gold-frame-inner {
+  padding: 10px;
+  background: var(--surface);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+/* Faint architectural arch silhouette for hero backgrounds. */
+.arch-motif {
+  background-image:
+    radial-gradient(ellipse 60% 50% at 68% 45%, rgba(185, 154, 90, 0.18), transparent),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='700' height='560' viewBox='0 0 700 560'%3E%3Cpath d='M120 560 V260 a230 230 0 0 1 460 0 V560' fill='none' stroke='rgba(185,154,90,0.18)' stroke-width='2'/%3E%3Cpath d='M170 560 V270 a180 180 0 0 1 360 0 V560' fill='none' stroke='rgba(185,154,90,0.12)' stroke-width='1.5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat, no-repeat;
+  background-position: center top, 50% 0;
+  background-size: auto, 700px auto;
+}
+
+/* Loose gold paint-stroke smear, used behind icon badges. */
+.paint-stroke {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='90' viewBox='0 0 160 90'%3E%3Cg fill='%23b99a5a' opacity='0.45'%3E%3Cellipse cx='40' cy='45' rx='38' ry='15' transform='rotate(-6 40 45)'/%3E%3Cellipse cx='120' cy='45' rx='38' ry='15' transform='rotate(6 120 45)'/%3E%3Cellipse cx='80' cy='45' rx='50' ry='19'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 160px 90px;
+}
+
+/* Original line-art peony accent for corners of dark sections — layered petals on a leafy stem. */
+.floral-corner {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='320' viewBox='0 0 260 320'%3E%3Cg fill='none' stroke='rgba(185,154,90,0.55)' stroke-width='1.5'%3E%3Cpath d='M60 300 C90 250 60 200 110 160 C130 145 150 140 165 135'/%3E%3Cg transform='translate(75 245) rotate(-20)'%3E%3Cpath d='M0 0 C15 -18 30 -18 40 -8 C30 2 15 2 0 0 Z'/%3E%3C/g%3E%3Cg transform='translate(65 205) rotate(10)'%3E%3Cpath d='M0 0 C15 -18 30 -18 40 -8 C30 2 15 2 0 0 Z'/%3E%3C/g%3E%3Cg transform='translate(110 172) rotate(-35)'%3E%3Cpath d='M0 0 C15 -18 30 -18 40 -8 C30 2 15 2 0 0 Z'/%3E%3C/g%3E%3Cg transform='rotate(0 170 90)'%3E%3Cpath d='M170 90 C148 64 148 38 170 25 C192 38 192 64 170 90 Z'/%3E%3C/g%3E%3Cg transform='rotate(45 170 90)'%3E%3Cpath d='M170 90 C148 64 148 38 170 25 C192 38 192 64 170 90 Z'/%3E%3C/g%3E%3Cg transform='rotate(90 170 90)'%3E%3Cpath d='M170 90 C148 64 148 38 170 25 C192 38 192 64 170 90 Z'/%3E%3C/g%3E%3Cg transform='rotate(135 170 90)'%3E%3Cpath d='M170 90 C148 64 148 38 170 25 C192 38 192 64 170 90 Z'/%3E%3C/g%3E%3Cg transform='rotate(180 170 90)'%3E%3Cpath d='M170 90 C148 64 148 38 170 25 C192 38 192 64 170 90 Z'/%3E%3C/g%3E%3Cg transform='rotate(225 170 90)'%3E%3Cpath d='M170 90 C148 64 148 38 170 25 C192 38 192 64 170 90 Z'/%3E%3C/g%3E%3Cg transform='rotate(270 170 90)'%3E%3Cpath d='M170 90 C148 64 148 38 170 25 C192 38 192 64 170 90 Z'/%3E%3C/g%3E%3Cg transform='rotate(315 170 90)'%3E%3Cpath d='M170 90 C148 64 148 38 170 25 C192 38 192 64 170 90 Z'/%3E%3C/g%3E%3Cg transform='rotate(22.5 170 90)'%3E%3Cpath d='M170 90 C158 74 158 60 170 50 C182 60 182 74 170 90 Z'/%3E%3C/g%3E%3Cg transform='rotate(67.5 170 90)'%3E%3Cpath d='M170 90 C158 74 158 60 170 50 C182 60 182 74 170 90 Z'/%3E%3C/g%3E%3Cg transform='rotate(112.5 170 90)'%3E%3Cpath d='M170 90 C158 74 158 60 170 50 C182 60 182 74 170 90 Z'/%3E%3C/g%3E%3Cg transform='rotate(157.5 170 90)'%3E%3Cpath d='M170 90 C158 74 158 60 170 50 C182 60 182 74 170 90 Z'/%3E%3C/g%3E%3Cg transform='rotate(202.5 170 90)'%3E%3Cpath d='M170 90 C158 74 158 60 170 50 C182 60 182 74 170 90 Z'/%3E%3C/g%3E%3Cg transform='rotate(247.5 170 90)'%3E%3Cpath d='M170 90 C158 74 158 60 170 50 C182 60 182 74 170 90 Z'/%3E%3C/g%3E%3Ccircle cx='170' cy='90' r='5'/%3E%3Cg transform='translate(105 60) rotate(-15)'%3E%3Cpath d='M0 20 C-10 5 -10 -10 0 -20 C10 -10 10 5 0 20 Z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: bottom right;
+  background-size: contain;
+}
+
+/* Subtle film-grain noise texture for dark sections, matching a photographic paper feel. */
+.grain-texture {
+  position: relative;
+}
+
+.grain-texture::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.06 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+}
+
+/* Faint 8-point star (rub el hizb) motif — a hint of texture, kept low-contrast so it never competes with text. */
+.pattern-heritage {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cg fill='none' stroke='rgba(185,154,90,0.16)' stroke-width='1'%3E%3Crect x='40' y='40' width='80' height='80'/%3E%3Crect x='40' y='40' width='80' height='80' transform='rotate(45 80 80)'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 160px 160px;
+}
+
+/* Thin repeating diamond-chain border — a restrained geometric accent for framing dark sections top/bottom. */
+.islamic-edge {
+  height: 12px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='12' viewBox='0 0 28 12'%3E%3Cg fill='none' stroke='%23b99a5a' stroke-width='1'%3E%3Cpath d='M0 6 L7 1 L14 6 L7 11 Z'/%3E%3Cpath d='M14 6 L21 1 L28 6 L21 11 Z'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-size: 28px 12px;
+}
+
+.frame-corners {
+  position: relative;
+}
+
+.frame-corners::before,
+.frame-corners::after,
+.frame-corners > .corner-tl,
+.frame-corners > .corner-br {
+  content: "";
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  border-color: var(--accent);
+  z-index: 10;
+}
+
+.frame-corners::before {
+  top: 8px;
+  left: 8px;
+  border-top: 2px solid var(--accent);
+  border-left: 2px solid var(--accent);
+}
+
+.frame-corners::after {
+  bottom: 8px;
+  right: 8px;
+  border-bottom: 2px solid var(--accent);
+  border-right: 2px solid var(--accent);
 }
